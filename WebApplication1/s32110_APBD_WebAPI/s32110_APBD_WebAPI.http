@@ -1,0 +1,6 @@
+@s32110_APBD_WebAPI_HostAddress = http://localhost:5174
+
+GET {{s32110_APBD_WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
